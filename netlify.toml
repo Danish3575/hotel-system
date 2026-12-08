@@ -1,0 +1,5 @@
+# Plain static HTML/CSS site — no framework, package manager, or build step.
+# The site's files live in the "downpart" folder, which is published as-is.
+[build]
+  publish = "downpart"
+  command = ""
